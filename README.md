@@ -15,6 +15,8 @@ Everything is free. There is no key and no account. The API allows up to 100 req
 | `examples/history.py` | The last seven days in Python, with no extra package |
 | `examples/history.sh` | The full history as a CSV file |
 
+The iframe example needs a page served over http or https. Opened straight from the disk, the frame stays empty.
+
 ## Endpoints
 
 - Latest value: https://ismarketup.com/api/climate
