@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>IsMarketUp Climate, fetch</title>
+<p id="climate">Loading…</p>
+<p>Source: <a href="https://ismarketup.com/climate">IsMarketUp</a> Climate</p>
+<script>
+  fetch("https://ismarketup.com/api/climate")
+    .then((res) => res.json())
+    .then((climate) => {
+      document.getElementById("climate").textContent =
+        `IsMarketUp Climate: ${climate.value} (${climate.label.en})`;
+    });
+</script>
+</html>
